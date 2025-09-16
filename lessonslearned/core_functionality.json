@@ -1,0 +1,137 @@
+{
+  "tests": [
+    {
+      "user": "Search category Hosting for me please",
+      "ai": "Great! I found your \"Hosting\" category! It's all set up as an Expense category. Can I assist you with anything else?"
+    },
+    {
+      "user": "List Categories by type Assets",
+      "ai": "Awesome! You've got 3 Asset categories: \"Current Assets\", \"Equipment\", and \"Fixed Assets\". Is there anything else you need help with?"
+    },
+    {
+      "user": "list for me Payees with name Adobe",
+      "ai": "Great! I found the payee you were looking for: \"Adobe\". What else can I assist you with today?"
+    },
+    {
+      "user": "List all of my categories that are expenses",
+      "ai": "Awesome! You have 13 Expense categories: \"Airfare\", \"Bank Fees\", \"Hosting\", \"Lodging\", \"Meals & Entertainment\", \"Operating Expenses\", \"Payroll Expenses\", \"Payroll Tappee\", \"Payroll Taxes\", \"Payroll Wages\", \"Software\", \"Supplies\", and \"Travel\". Is there anything else you need help with?"
+    },
+    {
+      "user": "Show me every payee whose name starts with “Ad”",
+      "ai": "Great! I found 2 payees that start with \"Ad\": \"Adobe\" and \"ADP\". Can I help you with anything else about these payees?"
+    },
+    {
+      "user": "Rename Bank Charges to Bank Fees please",
+      "ai": "Awesome! I've successfully renamed your category from \"Bank Charges\" to \"Bank Fees\". Is there anything else you'd like me to assist you with?"
+    },
+    {
+      "user": "Download my categories",
+      "ai": "Awesome! I've prepared your 24 categories and they're ready for download. Do you need help with anything else?"
+    },
+    {
+      "user": "Add new Payee named Want",
+      "ai": "Great! I've successfully added \"Want\" as a new payee. Now, you can use it for your transactions! Is there anything else you need help with?"
+    },
+    {
+      "user": "Add these three new Payee Pala, Paka, and Paja",
+      "ai": "Great job! I've added \"Pala\", \"Paka\", and \"Paja\" as payees. You can now use them for transactions! Need help with anything else?"
+    },
+    {
+      "user": "Download all my Payees please",
+      "ai": "Awesome! I've prepared all your 24 payees for download. Ready when you are! Anything else you need help with today?"
+    },
+    {
+      "user": "Add three new categories: Marketing, Hosting, Subscriptions",
+      "ai": "I'd be happy to help you add \"Marketing, Hosting, Subscriptions\"! However, I need to clarify: do you want to add these as payees or as categories?",
+      "followUp": [
+        {
+          "user": "as new category",
+          "ai": "To create the category, I need to know what type of account it should be. Options: Asset, Liability, Equity, Revenue, COGS, Expense, Bank Account, or Credit Card."
+        },
+        {
+          "user": "Liability for Marketing, Expense for Hosting and Equity for Subscriptions",
+          "ai": "Awesome! I've set up three new categories for you: Marketing as a Liability, Hosting as an Expense, and Subscriptions as Equity. Is there anything else you need help with?"
+        }
+      ]
+    },
+    {
+      "user": "Update the type of Marketing from Liability to COGS",
+      "ai": "Awesome! I've successfully updated the category \"Marketing\" from Liability to COGS. Is there anything else you'd like to update or change?"
+    },
+    {
+      "user": "Delete these 3 payees: Paja, Pala, and Paka",
+      "ai": "Are you sure you want to delete 3 payee(s): Paja, Pala, Paka? This action cannot be undone.",
+      "followUp": [
+        {
+          "user": "Are you sure you want to delete 3 payee(s): Paja, Pala, Paka? This action cannot be undone.",
+          "ai": "Great! I've successfully deleted the 3 payees: Paja, Pala, and Paka from your list. If there's anything else you need help with, like adding new payees or managing transactions, just let me know!"
+        }
+      ]
+    },
+    {
+      "user": "Delete these 3 categories: Marketing, Hosting, Subscriptions",
+      "ai": "Are you sure you want to delete 3 category(ies): Marketing, Hosting, Subscriptions? This action cannot be undone.",
+      "followUp": [
+        {
+          "user": "Yes please",
+          "ai": "Great! I've successfully deleted the 3 categories: Marketing, Hosting, and Subscriptions for you. If there's anything else you need assistance with, feel free to ask!"
+        }
+      ]
+    },
+    {
+      "user": "Delete Category Payroll Tappee please",
+      "ai": "Are you sure you want to delete the category \"Payroll Tappee\"? This action cannot be undone.",
+      "followUp": [
+        {
+          "user": "yes please",
+          "ai": "Great, I've successfully deleted the category 'Payroll Tappee' for you. If you need help with anything else, such as creating a new category or generating reports, feel free to ask!"
+        }
+      ]
+    },
+    {
+      "user": "Merge payee Want into payee Nvidia",
+      "ai": "Are you sure you want to merge \"Want\" into \"Nvidia\"? This will delete \"Want\" and move all its transactions to \"Nvidia\". This action cannot be undone.",
+      "followUp": [
+        {
+          "user": "Yes please",
+          "ai": "Great! I've successfully merged the payees and moved all transactions to the target payee. Is there anything else you'd like me to assist you with in your accounting tasks?"
+        }
+      ]
+    },
+    {
+      "user": "Change the parent of Payroll Tips to Payroll Expenses",
+      "ai": "Are you sure you want to move the category \"Payroll Tips\" under \"Payroll Expenses\"? This will change the category hierarchy.",
+      "followUp": [
+        {
+          "user": "Yes please",
+          "ai": "Great job! You've successfully moved the \"Payroll Tips\" category to Payroll Expenses. Is there anything else you'd like to rearrange or adjust in your account? I'm here to help!"
+        }
+      ]
+    },
+    {
+      "user": "merge Marketing and Airline Travel categories together",
+      "ai": "I'd be happy to help you merge those categories! To proceed, I need to know which category you'd like to keep. Which one should remain after the merge:\n\n• Keep \"Marketing\" and merge \"Airline Travel\" into it?\n• Keep \"Airline Travel\" and merge \"Marketing\" into it?\n\nPlease let me know which category you'd like to keep.",
+      "followUp": [
+        {
+          "user": "Keep Airline Travel",
+          "ai": "Are you sure you want to merge \"Marketing\" into \"Airline Travel\"? All transactions from \"Marketing\" will be moved to \"Airline Travel\" and \"Marketing\" will be deleted. This action cannot be undone."
+        },
+        {
+          "user": "yes please",
+          "ai": "Fantastic! Your \"Marketing\" category has been smoothly merged into \"Airline Travel\". Don't worry, no transactions were lost and the original \"Marketing\" category has been removed. What else can I assist you with today?"
+        }
+      ]
+    },
+    {
+      "user": "Move Airline Travel as a subcategory under Sales",
+      "ai": "Warning: Moving \"Airline Travel\" (Expense) under \"Sales\" (Revenue) will change the category type.\n\nThis move will:\n• Change \"Airline Travel\" from Expense to Revenue\n• Affect all child categories under \"Airline Travel\"\n• Potentially impact financial reporting\n\nAre you sure you want to proceed with this type change?",
+      "followUp": [
+        {
+          "user": "yes please proceed",
+          "ai": "Fantastic! I've moved your \"Airline Travel\" category to Sales, and changed its type from Expense to Revenue. What else can I assist you with today?"
+        }
+      ]
+    }
+  ],
+  "note": "These are just some example patterns of queries and outputs; the AI should be able to handle a much wider variety of phrasings, intents, and edge cases."
+}
